@@ -1,4 +1,4 @@
-# Movie Recommendation and Tracker
+# CPT111_Coursework3: Movie Recommendation and Tracker
 
 This repository contains the command-line Movie Recommendation and Tracker System developed for CPT111 Coursework 3. The application uses object-oriented Java, CSV file processing, collections, and exception handling to let users manage personal movie data and receive recommendations.
 
